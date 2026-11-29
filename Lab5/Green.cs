@@ -307,7 +307,7 @@ namespace Lab5
             }
             for (int i = 1; i < n; i++)
             {
-                int[] keyRow = array[i];https://github.com/ballehisseinsabre-netizen/BIVT-26-Lab-5/blob/main/Lab5/Green.cs
+                int[] keyRow = array[i];
                 int keyLen = len[i];
                 long keySum = sum[i];
                 int p = i - 1;
